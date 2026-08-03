@@ -1,4 +1,4 @@
-package com.klef.ms;
+package com.klef.soa;
 
 import java.util.ArrayList;
 import java.util.List;
